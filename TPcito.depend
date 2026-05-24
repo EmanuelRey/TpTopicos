@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1779599948 source:c:\users\ereyreboredo\desktop\topicos de programacion\tpcito\enut.c
+	"Enut.h"
+
+1779599519 c:\users\ereyreboredo\desktop\topicos de programacion\tpcito\enut.h
+	"globales.h"
+
+1779599814 c:\users\ereyreboredo\desktop\topicos de programacion\tpcito\globales.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1779599489 source:c:\users\ereyreboredo\desktop\topicos de programacion\tpcito\main.c
+	"Enut.h"
+
